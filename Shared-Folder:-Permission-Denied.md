@@ -8,6 +8,6 @@ The issue is complex and after having tried a million and one things, a few PuPH
 
 on the same line as:
 
-    config.vm.synced_folder "#{folder['source']}", "#{folder['target']}", id: "#{i}", type: 'nfs'
+    config.vm.synced_folder "#{folder['source']}", "/mnt/vagrant-#{i}", id: "#{i}", type: 'nfs'
 
 may solve your issue.
